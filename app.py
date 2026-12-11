@@ -8,6 +8,7 @@ import numpy as np
 import streamlit as st
 from PIL import Image, ImageOps
 
+
 st.set_page_config(page_title="FloodSense AI | Research Dashboard", page_icon="🌊", layout="wide", initial_sidebar_state="collapsed")
 
 CSS = """
